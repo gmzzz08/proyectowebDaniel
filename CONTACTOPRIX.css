@@ -1,0 +1,246 @@
+/* 
+Daniel Alonso Gómez
+2026
+Proyecto Web
+*/
+
+.contacto {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #080808;
+}
+
+.contacto h2 {
+    color: #D4AF37;
+    font-size: 35px;
+    letter-spacing: 4px;
+}
+
+.contacto p {
+    color: white;
+    margin-bottom: 40px;
+}
+
+.formulario-contacto {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid #D4AF37;
+    background-color: #111;
+    text-align: left;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+    color: #D4AF37;
+    margin-bottom: 9px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    background-color: #080808;
+    border: 1px solid #555;
+    color: white;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+}
+
+.formulario-contacto button {
+    width: 100%;
+    padding: 15px;
+    background-color: #D4AF37;
+    color: #080808;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario-contacto button:hover {
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.logo span {
+    color: #D4AF37;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #080808;
+    color: white;
+    padding-top: 85px;
+}
+
+
+.cabecera {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 5%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #080808;
+    border-bottom: 1px solid #D4AF37;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+footer {
+    background-color: #050505;
+    border-top: 1px solid #D4AF37;
+    text-align: center;
+    padding: 25px;
+    margin-top: 80px;
+}
+
+footer p {
+    color: #aaaaaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+
+    .nosotros {
+        padding: 55px 5%;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 28px;
+    }
+
+    .contenido-nosotros {
+        padding: 25px;
+    }
+
+    .texto-nosotros h3 {
+        font-size: 20px;
+    }
+
+}
+
+.menu-hamburguesa {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1002;
+}
+
+.menu-hamburguesa span {
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin: 6px 0;
+    background-color: #D4AF37;
+}
+
+@media screen and (max-width: 768px) {
+
+    .menu-hamburguesa {
+        display: block;
+    }
+
+    .cabecera {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }
+
+    .cabecera nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #080808;
+        border-bottom: 1px solid #D4AF37;
+    }
+
+    .cabecera nav.activo {
+        display: block;
+    }
+
+    .cabecera nav ul {
+        display: flex;
+        flex-direction: column;
+        padding: 25px;
+        gap: 25px;
+    }
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1,
+h2,
+h3,
+a {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.propiedad p {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.mapa-contacto {
+    margin: 60px auto;
+    width: 85%;
+    text-align: center;
+}
+
+.mapa-contacto h2 {
+    color: #D4AF37;
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.mapa-contacto iframe {
+    border: 1px solid #D4AF37 !important;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}

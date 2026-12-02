@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | PRIX LUXURY</title>
+
+    <link rel="stylesheet" href="PROYECTOWEB.css">
+    <link rel="stylesheet" href="CONTACTOPRIX.css">
+    <link rel="icon" type="image/svg+xml" href="img/faviconchulo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <div class="logo">
+            <img src="img/prixluxurylogo.png" alt="Logo PRIX LUXURY">
+            <h1>PRIX <span>LUXURY</span></h1>
+        </div>
+
+        <button class="menu-hamburguesa" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="PROYECTOWEB.html">Inicio</a></li>
+                <li><a href="PROYECTOWEB.html#propiedades">Propiedades</a></li>
+                <li><a href="PROYECTOWEB.html#galeria">Galería</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="contacto">
+
+            <h2>HABLEMOS DE EXCLUSIVIDAD</h2>
+
+            <p>
+                Estamos aquí para ayudarte a encontrar
+                una propiedad extraordinaria.
+            </p>
+
+        </section>
+
+
+        <form class="formulario-contacto">
+
+            <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono">
+            </div>
+
+            <div class="campo">
+                <label for="propiedad">Tipo de propiedad</label>
+                <select id="propiedad" name="propiedad" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="mansion">Mansión</option>
+                    <option value="villa">Villa</option>
+                    <option value="apartamento">Apartamento de lujo</option>
+                    <option value="otra">Otra propiedad</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué estás buscando..."
+                    required></textarea>
+            </div>
+
+            <button type="submit">ENVIAR SOLICITUD</button>
+
+        </form>
+
+        <div class="mapa-contacto">
+            <h2>ENCUÉNTRANOS</h2>
+
+            <iframe src="https://www.google.com/maps?q=Santa+Monica,+Los+Angeles,+California&output=embed" width="100%"
+                height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 PRIX LUXURY. Todos los derechos reservados.</p>
+
+        <p>EXCLUSIVE REAL ESTATE</p>
+
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const menu = document.querySelector(".cabecera nav");
+
+        menuBtn.addEventListener("click", function () {
+            menu.classList.toggle("activo");
+
+            const abierto = menu.classList.contains("activo");
+
+            menuBtn.setAttribute("aria-expanded", abierto);
+            menuBtn.setAttribute(
+                "aria-label",
+                abierto ? "Cerrar menú" : "Abrir menú"
+            );
+        });
+    </script>
+</body>
+
+</html>

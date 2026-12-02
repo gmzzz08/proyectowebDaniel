@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Web - PRIX LUXURY</title>
+    <link rel="stylesheet" href="PROYECTOWEB.css">
+    <link rel="icon" type="image/svg+xml" href="img/faviconchulo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="cabecera">
+
+        <div class="logo">
+            <img src="img/prixluxurylogo.png" alt="Logo PRIX LUXURY">
+            <h1>PRIX <span>LUXURY</span></h1>
+        </div>
+
+        <div class="topnav">
+            <input type="text" id="buscador" placeholder="Buscar propiedades...">
+            <button onclick="buscarPropiedad()">BUSCAR</button>
+        </div>
+
+        <button class="menu-hamburguesa" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#propiedades">Propiedades</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="CONTACTOPRIX.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-contenido">
+
+                <p class="subtitulo">EXCLUSIVE REAL ESTATE</p>
+
+                <h2>EL LUJO TIENE<br>UNA DIRECCIÓN</h2>
+
+                <p class="descripcion">
+                    Descubre propiedades extraordinarias
+                    y vive una experiencia única.
+                </p>
+
+                <a href="#propiedades" class="boton-dorado">
+                    DESCUBRIR PROPIEDADES
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="propiedades" id="propiedades">
+
+            <div class="titulo-seccion">
+                <p>SELECCIÓN EXCLUSIVA</p>
+                <h2>Propiedades destacadas</h2>
+            </div>
+
+            <div class="contenedor-propiedades">
+
+                <article class="tarjeta">
+
+                    <img src="img/mansionmodelo.jpg" alt="Mansión de lujo">
+
+                    <div class="info-tarjeta">
+                        <h3>Villa Royale</h3>
+                        <p>Mansión moderna con pisicna y jardín.</p>
+                        <span>4.500.000 €</span>
+                    </div>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <img src="img/salonmodelo.jpg" alt="Ático de lujo">
+
+                    <div class="info-tarjeta">
+                        <h3>Skyline Penthouse</h3>
+                        <p>Salón de lujo en el centro de la ciudad.</p>
+                        <span>2.800.000 €</span>
+                    </div>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <img src="img/villamodelo.jpg" alt="Villa mediterránea">
+
+                    <div class="info-tarjeta">
+                        <h3>Golden Coast</h3>
+                        <p>Una villa moderna junto al mar.</p>
+                        <span>3.200.000 €</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="galeria" id="galeria">
+
+            <div class="titulo-seccion">
+                <p>NUESTRO UNIVERSO</p>
+                <h2>Galería de lujo</h2>
+            </div>
+
+            <div class="rejilla-galeria">
+
+                <img src="img/galeria1.jpg" alt="Mansión moderna">
+                <img src="img/galeria2.jpg" alt="Salón de lujo">
+                <img src="img/galeria3.jpg" alt="Piscina exclusiva">
+                <img src="img/galeria4.jpg" alt="Dormitorio elegante">
+
+                <img src="img/galeria5.jpg" alt="Cocina de lujo">
+                <img src="img/galeria6.jpg" alt="Villa moderna">
+                <img src="img/galeria7.jpg" alt="Terraza exclusiva">
+                <img src="img/galeria8.jpg" alt="Casa junto al mar">
+
+                <img src="img/galeria9.jpg" alt="Mansión iluminada">
+                <img src="img/galeria10.jpg" alt="Interior elegante">
+                <img src="img/galeria11.jpg" alt="Piscina nocturna">
+                <img src="img/galeria12.jpg" alt="Salón panorámico">
+
+                <img src="img/galeria13.jpg" alt="Villa mediterránea">
+                <img src="img/galeria14.jpg" alt="Baño moderno">
+                <img src="img/galeria15.jpg" alt="Jardín de lujo">
+                <img src="img/galeria16.jpg" alt="Mansión exclusiva">
+
+            </div>
+
+        </section>
+
+        <section class="tabla-propiedades" id="catalogo">
+
+            <h2>CATÁLOGO EXCLUSIVO</h2>
+            <p>Descubre algunas de nuestras propiedades destacadas.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Propiedad</th>
+                        <th>Ubicación</th>
+                        <th>Tipo</th>
+                        <th>Superficie</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Villa Sunset</td>
+                        <td>Vinewood</td>
+                        <td>Villa</td>
+                        <td>450 m²</td>
+                        <td>2.500.000 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ocean Palace</td>
+                        <td>Paleto Bay</td>
+                        <td>Mansión</td>
+                        <td>720 m²</td>
+                        <td>4.800.000 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Golden Heights</td>
+                        <td>Downtown</td>
+                        <td>Ático</td>
+                        <td>280 m²</td>
+                        <td>1.900.000 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Diamond Estate</td>
+                        <td>Rockford Hills</td>
+                        <td>Mansión</td>
+                        <td>850 m²</td>
+                        <td>6.200.000 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>Royal Horizon</td>
+                        <td>Del Perro</td>
+                        <td>Apartamento</td>
+                        <td>190 m²</td>
+                        <td>1.200.000 €</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <section class="musica">
+            <h2>AMBIENTE PRIX LUXURY</h2>
+            <p>Una experiencia sonora exclusiva.</p>
+
+            <audio class="reproductor-audio" controls>
+                <source src="audio/No Role Modelz- J. Cole (Instrumental) - CAM -.mp3" type="audio/mpeg">
+                Tu navegador no admite audio.
+            </audio>
+        </section>
+
+        <section class="experiencias" id="experiencias">
+
+            <h2>EXPERIENCIAS PRIX LUXURY</h2>
+
+            <p>Descubre el lujo desde otra perspectiva.</p>
+
+            <div class="contenedor-videos">
+
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/go1q-Ei_i_0" title="Tour de una propiedad de lujo"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video">
+                    <video controls width="100%">
+                        <source src="videos/burnaboymansion.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="video">
+                    <video controls width="100%">
+                        <source src="videos/bowwow.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="video">
+                    <video controls width="100%">
+                        <source src="videos/wizkhalifahousetour.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="footer-logo">
+            <h2>PRIX <span>LUXURY</span></h2>
+            <p>Redefiniendo el concepto de exclusividad.</p>
+        </div>
+
+        <div class="footer-enlaces">
+            <h3>Explora</h3>
+            <a href="#inicio">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="CONTACTOPRIX.html">Contacto</a>
+        </div>
+
+        <div class="footer-contacto">
+            <h3>Contacto</h3>
+            <p>Excelencia en cada propiedad.</p>
+            <a href="CONTACTOPRIX.html">Solicitar información</a>
+        </div>
+
+        <div class="footer-final">
+            <p>© 2026 PRIX LUXURY. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const menu = document.querySelector(".cabecera nav");
+
+        menuBtn.addEventListener("click", function () {
+            menu.classList.toggle("activo");
+
+            const abierto = menu.classList.contains("activo");
+
+            menuBtn.setAttribute("aria-expanded", abierto);
+            menuBtn.setAttribute(
+                "aria-label",
+                abierto ? "Cerrar menú" : "Abrir menú"
+            );
+        });
+    </script>
+
+    <script>
+        function buscarPropiedad() {
+            const busqueda = document.getElementById("buscador")
+                .value.toLowerCase().trim();
+
+            const propiedades = document.querySelectorAll(".propiedad");
+
+            propiedades.forEach(function (propiedad) {
+                const contenido = propiedad.textContent.toLowerCase();
+
+                if (contenido.includes(busqueda)) {
+                    propiedad.style.display = "";
+                } else {
+                    propiedad.style.display = "none";
+                }
+            });
+        }
+    </script>
+
+</body>
+
+</html>

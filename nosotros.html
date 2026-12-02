@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sobre nosotros | PRIX LUXURY</title>
+
+    <meta name="description"
+        content="Conoce PRIX LUXURY, nuestra historia y nuestros servicios inmobiliarios exclusivos.">
+
+    <link rel="stylesheet" href="nosotros.css">
+    <link rel="icon" type="image/svg+xml" href="img/faviconchulo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <div class="logo">
+            <img src="img/prixluxurylogo.png" alt="Logo PRIX LUXURY">
+            <h1>PRIX <span>LUXURY</span></h1>
+        </div>
+
+        <button class="menu-hamburguesa" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="PROYECTOWEB.html">Inicio</a></li>
+                <li><a href="PROYECTOWEB.html#propiedades">Propiedades</a></li>
+                <li><a href="PROYECTOWEB.html#galeria">Galería</a></li>
+                <li><a href="CONTACTOPRIX.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="video-fondo">
+
+            <video autoplay muted loop playsinline>
+                <source src="videos/mansiontour.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este vídeo.
+            </video>
+
+            <div class="capa-oscura"></div>
+
+            <div class="contenido-video">
+                <h2>PRIX LUXURY</h2>
+                <p>Redefiniendo el concepto de exclusividad.</p>
+            </div>
+
+        </section>
+
+        <section class="nosotros" id="nosotros">
+
+            <div class="titulo-seccion">
+
+                <p>CONOCE NUESTRA HISTORIA</p>
+
+                <h2>Más que propiedades, experiencias</h2>
+
+            </div>
+
+
+            <div class="contenido-nosotros">
+
+                <div class="texto-nosotros">
+
+                    <h3>Bienvenido a PRIX LUXURY</h3>
+
+                    <p>
+                        Somos una inmobiliaria fundada por Michael De Santa, especializada en
+                        propiedades exclusivas. Nuestro objetivo
+                        es ofrecer experiencias únicas a quienes
+                        buscan algo extraordinario. Nuestras mansiones son inteligentes
+                        y constan con asistentes inteligentes.
+                    </p>
+
+                    <h3>Asistentes Disponibles</h3>
+
+                    <ul>
+                        <li>Angel</li>
+                        <li>Haviland</li>
+                        <li>OG</li>
+                    </ul>
+
+                    <h3>Nuestros servicios</h3>
+
+                    <ul>
+
+                        <li>Compra y venta de propiedades</li>
+
+                        <li>Alquiler de viviendas exclusivas</li>
+
+                        <li>Asesoramiento inmobiliario</li>
+
+                        <li>Gestión de propiedades:
+
+                            <ul>
+                                <li>Villas y mansiones</li>
+                                <li>Áticos de lujo</li>
+                                <li>Propiedades frente al mar</li>
+                            </ul>
+
+                        </li>
+
+                    </ul>
+
+
+                    <h3>Nuestro proceso de trabajo</h3>
+
+                    <ol>
+
+                        <li>Conocemos tus necesidades.</li>
+
+                        <li>Seleccionamos las mejores propiedades.</li>
+
+                        <li>Organizamos visitas personalizadas.</li>
+
+                        <li>Te acompañamos durante la compra.</li>
+
+                    </ol>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="fundador">
+
+            <div class="fundador-info">
+                <h2>NUESTRO FUNDADOR</h2>
+                <h3>Michael De Santa</h3>
+                <div class="fundador-imagen">
+                    <img src="img/michaeldesanta.webp" alt="Fundador de PRIX LUXURY">
+                </div>
+                <p>
+                    Nuestro fundador Michael De Santa - 2013
+                </p>
+
+                <div class="fundador-imagen">
+                    <img src="img/Lamar Jamal.png" alt="Fundador de PRIX LUXURY">
+                </div>
+                <p>
+                    Nuestro co-fundador Lamar Jamal - 2017
+                </p>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 PRIX LUXURY. Todos los derechos reservados.</p>
+
+        <p>EXCLUSIVE REAL ESTATE</p>
+
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const menu = document.querySelector(".cabecera nav");
+
+        menuBtn.addEventListener("click", function () {
+            menu.classList.toggle("activo");
+
+            const abierto = menu.classList.contains("activo");
+
+            menuBtn.setAttribute("aria-expanded", abierto);
+            menuBtn.setAttribute(
+                "aria-label",
+                abierto ? "Cerrar menú" : "Abrir menú"
+            );
+        });
+    </script>
+
+</body>
+
+</html>
